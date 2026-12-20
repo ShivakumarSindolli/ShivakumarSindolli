@@ -4,7 +4,7 @@
 
 CSE student at **KLE Technological University, Belagavi**. I build intelligent applications by combining AI/ML, software engineering, and real-world problem solving.
 
-I'm particularly interested in building practical AI systems — from LLM-powered multi-agent applications and machine learning pipelines to satellite-based intelligence and embedded AI.
+I'm particularly interested in practical AI systems — from LLM-powered multi-agent applications and machine learning pipelines to satellite-based intelligence and embedded AI.
 
 ---
 
@@ -20,13 +20,13 @@ I'm particularly interested in building practical AI systems — from LLM-powere
 | Project | Description | Tech Stack |
 |---|---|---|
 | [Sugarcane Harvest Sync](https://github.com/ShivakumarSindolli/sugarcane-harvest-sync) 🏆 | Satellite-based sugarcane maturity estimation and intelligent harvest scheduling connecting farmers and sugar mills. | Python, FastAPI, ML, Sentinel-2, GEE |
-| [TCS Retail Sentiment Chatbot](https://github.com/ShivakumarSindolli/TCS-Retail-Sentiment-Chatbot) 🏆 | SentimentIQ – An AI chatbot for customer sentiment and emotion analysis, PII masking, and intelligent review retrieval. | Python, React, FastAPI, RoBERTa, ChromaDB |
-| [Madhyastha AI](https://github.com/ShivakumarSindolli/Madhyastha_AI) | Multi-agent AI platform for multilingual dispute resolution, legal RAG, mediation, and arbitration support. | Python, FastAPI, LangChain, FAISS, LightGBM |
-| [Multilingual AI Medical Assistant](https://github.com/ShivakumarSindolli/Multilingual_AI_Medical_Assistant) | AI-powered multilingual medical assistance application for accessible healthcare guidance. | JavaScript, AI |
-| [AI Doctor Pro](https://github.com/ShivakumarSindolli/AI_doctor) | Multimodal AI medical assistant integrating voice, vision, medical RAG, and intelligent specialist triage. | Python, React, FastAPI, Groq |
+| [TCS Retail Sentiment Chatbot](https://github.com/ShivakumarSindolli/TCS-Retail-Sentiment-Chatbot) 🏆 | SentimentIQ – customer sentiment and emotion analysis, PII masking, and intelligent review retrieval. | Python, React, FastAPI, RoBERTa, ChromaDB |
+| [Madhyastha AI](https://github.com/ShivakumarSindolli/Madhyastha_AI) | Multi-agent platform for multilingual dispute resolution, legal RAG, mediation, and arbitration support. | Python, FastAPI, LangChain, FAISS, LightGBM |
+| [Multilingual AI Medical Assistant](https://github.com/ShivakumarSindolli/Multilingual_AI_Medical_Assistant) | Multilingual AI medical assistance application. | JavaScript |
+| [AI Doctor Pro](https://github.com/ShivakumarSindolli/AI_doctor) | AI medical assistant integrating conversational assistance and medical information retrieval. | Python, React, FastAPI, Groq |
 | [AQI Prediction](https://github.com/ShivakumarSindolli/AQI-Prediction-ML_Project) | Machine learning classification of Indian air quality categories using historical pollution data. | Python, Pandas, Scikit-learn |
-| [Customer Churn Prediction](https://github.com/ShivakumarSindolli/customer-churn-and-retention-prediction-platform) | Predicts customer churn and supports data-driven customer retention strategies. | Python, Machine Learning |
-| [Predicting and Controlling Slum Growth](https://github.com/ShivakumarSindolli/Predicting-and-Controlling-Slum-Growth) | C++ urban risk assessment system using graph algorithms, growth estimation, and resource optimization. | C++, DAA, Graph Algorithms |
+| [Customer Churn Prediction](https://github.com/ShivakumarSindolli/customer-churn-and-retention-prediction-platform) | Predicts customer churn and supports data-driven retention strategies. | Python, Machine Learning |
+| [Predicting and Controlling Slum Growth](https://github.com/ShivakumarSindolli/Predicting-and-Controlling-Slum-Growth) | C++ urban risk assessment using graph algorithms, growth estimation, and resource optimization. | C++, DAA, Graph Algorithms |
 
 ---
 
@@ -44,14 +44,13 @@ I'm particularly interested in building practical AI systems — from LLM-powere
 ### AI / Machine Learning / Data Science
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-**Areas & Tools:**
-
+**Areas & Tools**
 - Supervised Machine Learning
 - Deep Learning and CNNs
 - Natural Language Processing
@@ -61,8 +60,7 @@ I'm particularly interested in building practical AI systems — from LLM-powere
 - Computer Vision
 - Model Quantization and Edge AI
 - LangChain, ChromaDB, FAISS
-- Groq API and Microsoft Presidio
-- Sentence Transformers
+- Groq API, Microsoft Presidio, Sentence Transformers
 
 ### Frontend Development
 
@@ -87,7 +85,7 @@ I'm particularly interested in building practical AI systems — from LLM-powere
 - STM32 and ARM-based embedded systems
 - Arduino and microcontroller programming
 - Edge AI and Neural Processing Units (NPU)
-- MATLAB and Wireless Network Simulation
+- MATLAB and wireless network simulation
 - USRP, SDR and OpenAirInterface
 - Sentinel-1 and Sentinel-2 satellite data
 - Google Earth Engine and NDVI analysis
@@ -118,14 +116,11 @@ Also worked with: STM32CubeIDE, Arduino IDE, Wireshark, Onshape and MobaXterm.
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShivakumarSindolli&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivakumarSindolli&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShivakumarSindolli&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShivakumarSindolli&theme=tokyonight&hide_border=true" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivakumarSindolli&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ShivakumarSindolli&theme=tokyonight&hide_border=true)
 
 ---
 
