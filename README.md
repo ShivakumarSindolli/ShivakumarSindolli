@@ -4,8 +4,6 @@
 
 CSE student at **KLE Technological University, Belagavi**. I build intelligent applications by combining AI/ML, software engineering, and real-world problem solving.
 
-I'm particularly interested in practical AI systems — from LLM-powered multi-agent applications and machine learning pipelines to satellite-based intelligence and embedded AI.
-
 ---
 
 ## 🏆 Hackathon Achievements
