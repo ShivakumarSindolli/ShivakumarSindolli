@@ -25,7 +25,6 @@ I'm particularly interested in practical AI systems — from LLM-powered multi-a
 | [Multilingual AI Medical Assistant](https://github.com/ShivakumarSindolli/Multilingual_AI_Medical_Assistant) | Multilingual AI medical assistance application. | JavaScript |
 | [AI Doctor Pro](https://github.com/ShivakumarSindolli/AI_doctor) | AI medical assistant integrating conversational assistance and medical information retrieval. | Python, React, FastAPI, Groq |
 | [AQI Prediction](https://github.com/ShivakumarSindolli/AQI-Prediction-ML_Project) | Machine learning classification of Indian air quality categories using historical pollution data. | Python, Pandas, Scikit-learn |
-| [Customer Churn Prediction](https://github.com/ShivakumarSindolli/customer-churn-and-retention-prediction-platform) | Predicts customer churn and supports data-driven retention strategies. | Python, Machine Learning |
 | [Predicting and Controlling Slum Growth](https://github.com/ShivakumarSindolli/Predicting-and-Controlling-Slum-Growth) | C++ urban risk assessment using graph algorithms, growth estimation, and resource optimization. | C++, DAA, Graph Algorithms |
 
 ---
@@ -114,21 +113,11 @@ Also worked with: STM32CubeIDE, Arduino IDE, Wireshark, Onshape and MobaXterm.
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShivakumarSindolli&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivakumarSindolli&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ShivakumarSindolli&theme=tokyonight&hide_border=true)
-
----
-
 ## 📫 Connect With Me
 
 - 💼 Portfolio: [shivakumarsportfolio.vercel.app](https://shivakumarsportfolio.vercel.app/)
 - 🐙 GitHub: [@ShivakumarSindolli](https://github.com/ShivakumarSindolli)
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/shivakumar-sindolli-7b4b69394/)
 
 ---
 
