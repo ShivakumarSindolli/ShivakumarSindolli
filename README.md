@@ -20,8 +20,7 @@ CSE student at **KLE Technological University, Belagavi**. I build intelligent a
 | [Sugarcane Harvest Sync](https://github.com/ShivakumarSindolli/sugarcane-harvest-sync) 🏆 | Satellite-based sugarcane maturity estimation and intelligent harvest scheduling connecting farmers and sugar mills. | Python, FastAPI, ML, Sentinel-2, GEE |
 | [TCS Retail Sentiment Chatbot](https://github.com/ShivakumarSindolli/TCS-Retail-Sentiment-Chatbot) 🏆 | SentimentIQ – customer sentiment and emotion analysis, PII masking, and intelligent review retrieval. | Python, React, FastAPI, RoBERTa, ChromaDB |
 | [Madhyastha AI](https://github.com/ShivakumarSindolli/Madhyastha_AI) | Multi-agent platform for multilingual dispute resolution, legal RAG, mediation, and arbitration support. | Python, FastAPI, LangChain, FAISS, LightGBM |
-| [Multilingual AI Medical Assistant](https://github.com/ShivakumarSindolli/Multilingual_AI_Medical_Assistant) | Multilingual AI medical assistance application. | JavaScript |
-| [AI Doctor Pro](https://github.com/ShivakumarSindolli/AI_doctor) | AI medical assistant integrating conversational assistance and medical information retrieval. | Python, React, FastAPI, Groq |
+| [Multilingual AI Medical Assistant](https://github.com/ShivakumarSindolli/AI_doctor) | AI medical assistant integrating conversational assistance and medical information retrieval. | Python, React, FastAPI, Groq |
 | [AQI Prediction](https://github.com/ShivakumarSindolli/AQI-Prediction-ML_Project) | Machine learning classification of Indian air quality categories using historical pollution data. | Python, Pandas, Scikit-learn |
 | [Predicting and Controlling Slum Growth](https://github.com/ShivakumarSindolli/Predicting-and-Controlling-Slum-Growth) | C++ urban risk assessment using graph algorithms, growth estimation, and resource optimization. | C++, DAA, Graph Algorithms |
 
